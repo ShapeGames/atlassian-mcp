@@ -53,24 +53,6 @@ Add this to your Cursor MCP settings (`~/.cursor/mcp.json`):
 {
   "mcpServers": {
     "atlassian": {
-      "command": "node",
-      "args": ["/path/to/atlassian-mcp/dist/index.js"],
-      "env": {
-        "ATLASSIAN_BASE_URL": "https://your-domain.atlassian.net",
-        "ATLASSIAN_EMAIL": "your-email@example.com",
-        "ATLASSIAN_API_TOKEN": "your-api-token"
-      }
-    }
-  }
-}
-```
-
-Or if using bun directly:
-
-```json
-{
-  "mcpServers": {
-    "atlassian": {
       "command": "bun",
       "args": ["run", "/path/to/atlassian-mcp/index.ts"],
       "env": {
